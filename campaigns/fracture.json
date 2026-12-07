@@ -1,0 +1,93 @@
+{
+  "schema": "war.multiverse.campaign.v1",
+  "id": "war.fracture",
+  "title": "La Fracture",
+  "status": "draft",
+  "universes": [
+    "iron-defiance",
+    "slime-adventure"
+  ],
+  "chapters": [
+    {
+      "id": "ch01",
+      "number": 1,
+      "world": "iron-defiance",
+      "title": "L'Engagement",
+      "summary": "Le protagoniste découvre le conflit, son escouade et les responsabilités du combat.",
+      "dimension": "3d"
+    },
+    {
+      "id": "ch02",
+      "number": 2,
+      "world": "iron-defiance",
+      "title": "L'Escalade",
+      "summary": "Le conflit s'étend et des anomalies inexpliquées apparaissent.",
+      "dimension": "3d"
+    },
+    {
+      "id": "ch03",
+      "number": 3,
+      "world": "iron-defiance",
+      "title": "Le Dernier Jour",
+      "summary": "Une attaque nucléaire fictive coïncide avec l'ouverture d'une fracture dimensionnelle.",
+      "dimension": "3d",
+      "exitEvent": "fracture.opened"
+    },
+    {
+      "id": "ch04",
+      "number": 4,
+      "world": "slime-adventure",
+      "title": "L'Éveil",
+      "summary": "Le même protagoniste reprend connaissance dans un monde fantastique peuplé de slimes.",
+      "dimension": "2.5d",
+      "entryEvent": "fracture.arrival"
+    },
+    {
+      "id": "ch05",
+      "number": 5,
+      "world": "slime-adventure",
+      "title": "Un monde sans guerre",
+      "summary": "Apprentissage des lois de ce monde, découverte de la magie et rencontre de ses habitants.",
+      "dimension": "2.5d"
+    },
+    {
+      "id": "ch06",
+      "number": 6,
+      "world": "slime-adventure",
+      "title": "Les Fragments",
+      "summary": "Des traces du monde d'origine suggèrent que plusieurs réalités sont reliées.",
+      "dimension": "2.5d"
+    }
+  ],
+  "transitions": [
+    {
+      "id": "iron-to-slime",
+      "from": "ch03",
+      "to": "ch04",
+      "trigger": "fracture.opened",
+      "arrival": "fracture.arrival",
+      "carry": [
+        "protagonistId",
+        "chapter",
+        "memoryFlags"
+      ],
+      "inventoryPolicy": "isolated",
+      "checkpoint": "required",
+      "implementation": "pending-framework-adapter"
+    }
+  ],
+  "creativeDecisions": {
+    "confirmed": [
+      "Trois premiers chapitres dans Iron Defiance",
+      "Attaque nucléaire fictive à la fin du chapitre 3",
+      "Téléportation du joueur dans Slime Adventure"
+    ],
+    "proposed": [
+      "Titre La Fracture",
+      "Titres et contenu des chapitres",
+      "Passage 3D vers 2.5D",
+      "Conservation de l'identité et des souvenirs; inventaire séparé",
+      "Origine surnaturelle encore inexpliquée de la fracture"
+    ]
+  }
+}
