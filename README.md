@@ -22,3 +22,7 @@ MV.02 : scénario et missions des trois chapitres Iron Defiance.
 MV.03 : cinématique de fracture et arrivée dans Slime Adventure.
 MV.04 : progression commune et intégration au framework.
 MV.05 : scènes jouables, tests de transitions et sauvegardes.
+
+## Version et règles
+
+Version 0.1.0 (la bible narrative est en v0.1). Les règles du dépôt sont dans `AGENTS.md`.
